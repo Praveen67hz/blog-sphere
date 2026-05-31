@@ -1,0 +1,225 @@
+.blog-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.blog-detail {
+  background: #ffffff;
+  padding: 30px;
+  border: 2px solid #5e7691;
+  border-radius:10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  animation: popUp 0.4s ease-in-out forwards;
+
+}
+
+@keyframes popUp {
+  from {
+      transform: scale(0.9);
+      opacity: 0;
+  }
+  to {
+      transform: scale(1);
+      opacity: 1;
+  }
+}
+
+h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.blog-meta {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.blog-content {
+  font-size: 16px;
+  line-height: 26px;
+  color: #444;
+  white-space: pre-wrap;
+  margin-bottom: 30px;
+}
+
+.edit-input {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.edit-textarea {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  margin-bottom: 25px;
+}
+
+.button-group {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #45a049;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.save-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.save-btn:hover {
+  background-color: #2980b9;
+}
+
+.cancel-btn {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #7f8c8d;
+}
+
+.comments-section {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.comments-section h3 {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.comments-section p {
+  font-size: 1.1em;
+  color: #555;
+}
+
+.comment {
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.comment p strong {
+  font-weight: bold;
+  color: #333;
+}
+
+.comment p em {
+  font-size: 0.9em;
+  color: #888;
+  margin-left: 10px;
+}
+
+.comment p:last-child {
+  font-size: 1em;
+  color: #555;
+}
+
+.comment-form {
+  margin-top: 20px;
+}
+
+.comment-form textarea {
+  width:100%;
+  max-width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 1em;
+  color: #333;
+  background-color: #fff;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.add-comment-btn {
+  margin-top: 10px;
+  padding: 8px 8px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s;
+}
+
+.add-comment-btn:hover {
+  background-color: #0056b3;
+}
+
+.back-link-container {
+  text-align: right;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top:10px;
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #2c80b4;
+}
+
+.blog-image {
+  margin: 1rem 0;
+}
+.responsive-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}

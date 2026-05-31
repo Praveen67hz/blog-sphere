@@ -1,0 +1,132 @@
+.manage-blogs {
+    padding: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin-left:220px;
+}
+  
+  .manage-blogs__title {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .manage-blogs__empty {
+    font-size: 1.2rem;
+    color: #888;
+  }
+  
+  .manage-blogs__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .blog-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .blog-card__title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .blog-card__meta {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 15px;
+  }
+  
+  .blog-card__actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .blog-card__button {
+    padding: 8px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .blog-card__edit {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .blog-card__edit:hover {
+    background-color: #e0a800;
+  }
+  
+  .blog-card__delete {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .blog-card__delete:hover {
+    background-color: #c82333;
+  }
+  
+  .blog-card__approve {
+    background-color: #0a90ce9c;
+    color: white;
+  }
+  
+  .blog-card__approve:hover {
+    background-color: #218838;
+  }
+  
+  .blog-card__reject {
+    background-color: #6c757d;
+    color: white;
+  }
+  
+  .blog-card__reject:hover {
+    background-color: #5a6268;
+  }
+  
+  .blog-card__revert {
+    background-color: #f0ad4e; 
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin-left: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .blog-card__revert:hover {
+    background-color: #ec971f; 
+  }
+  
+  .manage-blogs__back-link {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .manage-blogs__link {
+    font-size: 1rem;
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .manage-blogs__link:hover {
+    text-decoration: underline;
+  }
+  

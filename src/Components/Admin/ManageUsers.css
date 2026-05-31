@@ -1,0 +1,108 @@
+.admin-users-container {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 20px;
+    margin-left:220px;
+  }
+  
+  .admin-users-container h1 {
+    font-size: 28px;
+    margin-bottom: 24px;
+    text-align: center;
+    color: #333;
+  }
+  
+  .users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .users-table thead {
+    background-color: #f5f5f5;
+  }
+  
+  .users-table th,
+  .users-table td {
+    padding: 16px;
+    text-align: left;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .users-table th {
+    font-weight: 600;
+    color: #555;
+  }
+  
+  .users-table tr:last-child td {
+    border-bottom: none;
+  }
+  
+  .users-table button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .users-table button:hover {
+    opacity: 0.9;
+  }
+  
+  .users-table .delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+  }
+  
+  .users-table .delete-btn:hover {
+    background-color: #e60000;
+  }
+  
+  .users-table button:not(.delete-btn) {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .edit-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  .edit-form input,
+  .edit-form select {
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .form-actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .form-actions button {
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 6px;
+  }
+  
+  .form-actions button:hover {
+    background-color: #0056b3;
+  }
+  
+  
+  .users-table tbody tr:hover {
+    background-color: #f9f9f9;
+  }
+  

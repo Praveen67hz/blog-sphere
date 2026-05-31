@@ -1,0 +1,50 @@
+.user-blogs-container {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    max-width: 100%;
+  }
+.abc{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+  
+  .user-blogs-heading {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .no-blogs-message {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .user-blog-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #f9f9f9;
+  }
+  
+  .blog-card-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .blog-card-subtitle {
+    font-size: 16px;
+    margin: 10px 0 5px;
+  }
+  
+  .blog-card-content p {
+    margin: 0 0 10px;
+  }
+  
+  .blog-card-meta p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #444;
+  }
+  
